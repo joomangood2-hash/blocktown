@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>블록타운 - 부동산 경매 조각투자</title>
+<meta name="description" content="벤처기업 (주)업타운의 부동산 경매 조각투자. 500만원부터 투자하고 소득공제까지, 블록타운">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="javascript:void 0" onclick="document.getElementById('app').focus()">본문 바로가기</a>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a href="#home" class="logo"><span class="logo-mark">B</span><span><b>BLOCK TOWN</b><small>부동산 경매 조각투자</small></span></a>
+    <nav class="gnb" id="gnb">
+      <a href="#about">블록타운 소개</a>
+      <a href="#venture">벤처투자·소득공제</a>
+      <a href="#guide">투자 가이드</a>
+      <a href="#products">투자상품</a>
+      <a href="#disclosure">투자공시</a>
+      <a href="#board-notice">공지사항</a>
+      <a href="#calc">계산기</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="top-user" id="topUser"></div>
+    <button class="menu-btn" id="menuBtn" aria-label="메뉴 열기">☰</button>
+  </div>
+</header>
+
+<div class="ticker" id="ticker"></div>
+
+<main id="app" tabindex="-1"></main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-links">
+      <a href="#terms-terms">이용약관</a>
+      <a href="#terms-privacy"><b>개인정보처리방침</b></a>
+      <a href="#terms-risk">투자위험 고지</a>
+      <a href="#terms-limit">책임의 한계</a>
+      <a href="#qna">1:1 문의</a>
+      <a href="#admin">관리자</a>
+    </div>
+    <p>(주)업타운 · 사업자등록번호 133-81-31947 · 대표이사 김용철 · 이메일 7710703@naver.com</p>
+    <p class="risk">투자위험 고지: 이 투자는 원금이 보장되지 않고 예금자보호 대상이 아니며, 원금 손실이 발생할 수 있습니다. 예상 수익률·성과보수·세금 환급액은 확정 금액이 아니며, 소득공제는 법정 요건을 충족해야 적용됩니다. 투자 전 투자설명서와 위험고지를 반드시 확인하세요.</p>
+    <p class="copy">© BLOCK TOWN. All rights reserved.</p>
+  </div>
+</footer>
+
+<a class="float-chat" href="#qna" title="상담하기">💬<span>상담</span></a>
+<button class="float-top" onclick="scrollTo({top:0,behavior:'smooth'})" aria-label="맨 위로">↑</button>
+
+<div class="modal" id="modal" hidden><div class="modal-box" role="dialog" aria-modal="true"><button class="modal-x" onclick="closeModal()" aria-label="닫기">×</button><div id="modalBody"></div></div></div>
+<div class="toast" id="toast" hidden></div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
